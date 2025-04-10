@@ -2,13 +2,15 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { HiDownload } from "react-icons/hi";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faArrowDown } from '@fortawesome/free-solid-svg-icons';
+
 
 console.log(motion);
 export default function Intro() {
   return (
     <section className="flex flex-col items-center justify-center h-[75vh]">
-      <div className="">
+      <div>
         <motion.div 
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
@@ -28,8 +30,8 @@ export default function Intro() {
           transition={{ duration: 1, delay: 1.8 }}
           className="flex gap-4 mt-10"
           >
-            <a className="flex items-center bg-[#01861e] text-white px-7 py-3 hover:bg-[#175925] rounded-full">
-              Download CV <span className="ml-2"><HiDownload /></span>
+            <a className="flex items-center bg-[#01861e] text-white px-7 py-3 hover:bg-[#175925] rounded-full hover:scale-105 transition-all duration-500 ease-in-out">
+              Download CV <FontAwesomeIcon className="ml-2" icon={faArrowDown} size="xs" />
             </a>
           </motion.div>
         </div>

@@ -32,13 +32,15 @@ export default function Header() {
           className="fixed top-0 w-full h-full flex items-center justify-between px-4 lg:px-[5rem]"
           variants={navbarVariants}
         >
-          <Image
-            height={40}
-            width={200}
-            src="/jconvencido.png"
-            alt="jconvencido logo"
-            className="mt-[0.5rem] lg:mt-0 sm:h-[50px] sm:w-[200px] lg:h-[65px] lg:w-[250px]"
-          />
+          <Link href="/">
+            <Image
+              height={40}
+              width={200}
+              src="/jconvencido.png"
+              alt="jconvencido logo"
+              className="mt-[0.5rem] lg:mt-0 sm:h-[50px] sm:w-[200px] lg:h-[65px] lg:w-[250px]"
+            />
+          </Link>
           <button
             className="block lg:hidden text-2xl"
             onClick={toggleMenu}

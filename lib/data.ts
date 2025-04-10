@@ -1,3 +1,4 @@
+import { link } from "fs";
 import React from "react";
 
 export const links = [
@@ -50,27 +51,31 @@ export const experiencesData = [
 
 export const projectsData = [
   {
-    title: "CorpComment",
+    title: "ScreenSteps Business Website",
     description:
-      "I worked as a full-stack developer on this startup project for 2 years. Users can give public feedback to companies.",
-    tags: ["React", "Next.js", "MongoDB", "Tailwind", "Prisma"],
-    imageUrl: 'corpcommentImg',
+      "Developed reusable modules and features for the business website using HubSpot CMS. I also led the complete revamp of the pricing page and navigation to ensure responsiveness and cross-browser compatibility.",
+    tags: ["HubSpot", "JavaScript", "HubL", "Css"],
+    imageUrl: '/jac-project-3.gif',
+    link: "https://www.screensteps.com/",
   },
   {
-    title: "rmtDev",
+    title: "Crypto Coin Website",
     description:
-      "Job board for remote developer jobs. I was the front-end developer. It has features like filtering, sorting and pagination.",
-    tags: ["React", "TypeScript", "Next.js", "Tailwind", "Redux"],
-    imageUrl: 'rmtdevImg',
+      "A website for crypto coin project. I was the only developer and I implemented parallax scrolling and responsive design. I created the website using HTML, CSS and JavaScript.",
+    tags: ["Html", "Css", "JavaScript"],
+    imageUrl: '/jac-project-2.gif',
+    link: "https://jconvencido.github.io/bln/",
   },
   {
-    title: "Word Analytics",
+    title: "SpotPH",
     description:
-      "A public web app for quick analytics on text. It shows word count, character count and social media post limits.",
-    tags: ["React", "Next.js", "SQL", "Tailwind", "Framer"],
-    imageUrl: 'wordanalyticsImg',
+      "SpotPH allows user to rate (star rating) and leave comments for local tourist spots in the Philippines. I used PHP and MySQL for the backend and JavaScript for the frontend.",
+    tags: ["PHP", "JavaScript", "Css", "SQL"],
+    imageUrl: '/jac-project-1.gif',
+    link: "https://jconvencido.github.io/bln/",
   },
-] as const;
+  
+];
 
 export const skillsData = [
   "HTML",

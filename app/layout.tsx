@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Karla } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/header";
+import { config } from '@fortawesome/fontawesome-svg-core';
+import '@fortawesome/fontawesome-svg-core/styles.css';
 
 const karlaSans = Karla({
   weight: ['400', '600', '700', '800'],
@@ -9,6 +11,7 @@ const karlaSans = Karla({
   subsets: ["latin"],
 });
 
+config.autoAddCss = false;
 
 export const metadata: Metadata = {
   title: "Jude Andy | Portfolio",
