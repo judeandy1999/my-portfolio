@@ -55,7 +55,7 @@ export const projectsData = [
     description:
       "Developed reusable modules and features for the business website using HubSpot CMS. I also led the complete revamp of the pricing page and navigation to ensure responsiveness and cross-browser compatibility.",
     tags: ["HubSpot", "JavaScript", "HubL", "Css"],
-    imageUrl: '/jac-project-3.gif',
+    imageUrl: '/project-3.gif',
     link: "https://www.screensteps.com/",
   },
   {
@@ -63,7 +63,7 @@ export const projectsData = [
     description:
       "A website for crypto coin project. I was the only developer and I implemented parallax scrolling and responsive design. I created the website using HTML, CSS and JavaScript.",
     tags: ["Html", "Css", "JavaScript"],
-    imageUrl: '/jac-project-2.gif',
+    imageUrl: '/project-2.gif',
     link: "https://jconvencido.github.io/bln/",
   },
   {
@@ -71,7 +71,7 @@ export const projectsData = [
     description:
       "SpotPH allows user to rate (star rating) and leave comments for local tourist spots in the Philippines. I used PHP and MySQL for the backend and JavaScript for the frontend.",
     tags: ["PHP", "JavaScript", "Css", "SQL"],
-    imageUrl: '/jac-project-1.gif',
+    imageUrl: '/project-1.gif',
     link: "https://jconvencido.github.io/bln/",
   },
   
