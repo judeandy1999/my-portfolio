@@ -27,7 +27,7 @@ export default function WorkCard({ title, description, tags, imageUrl, link }: P
       align-center my-12 items-center items-start"
     >
       <div 
-        className="pt-[6rem] pl-16"
+        className="pt-[12rem] pl-16"
         // style={{
         //   scaleY: scrollYProgress,
         //   opacity: scrollYProgress,
@@ -48,7 +48,7 @@ export default function WorkCard({ title, description, tags, imageUrl, link }: P
         width={800}
         src={imageUrl}
         alt={title}
-        className="z-[-99] h-[300px] w-[300px] md:h-[550px] md:w-[900px] lg:h-[600px] md:w-[1000px] lg:absolute md:right-[-10rem] lg:right-[-5rem] right-4"
+        className="z-[-99] h-[300px] w-[300px] md:h-[550px] md:w-[900px] lg:h-[600px] md:w-[1000px] lg:absolute md:right-[-10rem] lg:right-0 right-4"
       />
     </div>
   );
