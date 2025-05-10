@@ -40,6 +40,7 @@ export const experiencesData = [
       Optimized web application performance by more than 50% through strategic code refactoring and performance tuning.
     `,
     date: "August 2022 - Present",
+    skills: ["nextjs", "dotnet", "typescript", "react", "emberjs", "tailwind", "redux", "openai", "javascript"],
     imageUrl: "/fullscale-logo.png",
   },
   {
@@ -52,6 +53,7 @@ export const experiencesData = [
       Built reusable components to streamline development and improve code maintainability.
     `,
     date: "April 2022 - August 2022",
+    skills: ["nextjs", "typescript", "react", "tailwind"],
     imageUrl: "/pragtech-logo.png",
   },
   {
@@ -63,6 +65,7 @@ export const experiencesData = [
       Worked closely with clients to understand their needs and translate them into functional and creative web solutions.
     `,
     date: "January 2021 - February 2022",
+    skills: ["html", "javascript", "css", "php"],
     imageUrl: "/freelance-logo.png",
   },
 ] as const;
@@ -72,7 +75,7 @@ export const projectsData = [
     title: "ScreenSteps Business Website",
     description:
       "Developed reusable modules and features for the business website using HubSpot CMS. I also led the complete revamp of the pricing page and navigation to ensure responsiveness and cross-browser compatibility.",
-    tags: ["HubSpot", "JavaScript", "HubL", "Css"],
+    tags: ["HubSpot", "JavaScript", "html", "Css"],
     imageUrl: '/project-3.gif',
     link: "https://www.screensteps.com/",
   },
@@ -88,7 +91,7 @@ export const projectsData = [
     title: "SpotPH",
     description:
       "SpotPH allows user to rate (star rating) and leave comments for local tourist spots in the Philippines. I used PHP and MySQL for the backend and JavaScript for the frontend.",
-    tags: ["PHP", "JavaScript", "Css", "SQL"],
+    tags: ["PHP", "JavaScript", "html", "Css", "SQL"],
     imageUrl: '/project-1.gif',
     link: "",
   },
