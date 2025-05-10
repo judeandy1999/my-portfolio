@@ -30,8 +30,8 @@ export default function Intro() {
         >
           {/* Download CV Button */}
           <a
-            href="/Jude_Andy_Convencido_-_Software_Developer__Software_Engineer.pdf" // Path to the CV file in the public directory
-            download="Jude_Andy_Convencido_CV.pdf" // Suggested file name for download
+            href="/Jude_Andy_Convencido_-_Software_Developer__Software_Engineer.pdf"
+            download="Jude_Andy_Convencido_CV.pdf"
             className="flex items-center bg-[#01861e] text-white px-7 py-3 hover:bg-[#175925] rounded-full hover:scale-105 transition-all duration-500 ease-in-out"
           >
             Download CV <FontAwesomeIcon className="ml-2" icon={faArrowDown} size="xs" />

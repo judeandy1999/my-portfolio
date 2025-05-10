@@ -14,27 +14,26 @@ type ProjectProps = {
 };
 
 export default function WorkCard({ title, description, tags, imageUrl, link }: ProjectProps) {
-  const ref = useRef<HTMLDivElement>(null); // Create a reference for the card
-  const isInView = useInView(ref, { once: true, margin: "-250px 0px" }); // Trigger animation when in view
+  const ref = useRef<HTMLDivElement>(null);
+  const isInView = useInView(ref, { once: true, margin: "-250px 0px" });
 
-  // Animation Variants
   const cardVariants = {
-    hidden: { opacity: 0, y: 50, scale: 0.9 }, // Start below, slightly smaller, and invisible
-    visible: { opacity: 1, y: 0, scale: 1 }, // End in position, fully visible, and normal size
+    hidden: { opacity: 0, y: 50, scale: 0.9 },
+    visible: { opacity: 1, y: 0, scale: 1 },
   };
 
   return (
     <motion.div
-      ref={ref} // Attach the reference to the card
+      ref={ref}
       className="transition relative lg:min-h-[70vh] grid grid-cols-1 xl:grid-cols-[3fr_1.5fr] gap-0 lg:gap-6 justify-center items-center my-12"
-      variants={cardVariants} // Use animation variants
-      initial="hidden" // Initial animation state
-      animate={isInView ? "visible" : "hidden"} // Animate to visible when in view
+      variants={cardVariants}
+      initial="hidden"
+      animate={isInView ? "visible" : "hidden"}
       transition={{
-        type: "spring", // Use spring-based animation
-        stiffness: 80, // Adjust stiffness for smoothness
-        damping: 20, // Control the bounce effect
-        duration: 0.8, // Optional: Set a duration for the animation
+        type: "spring",
+        stiffness: 80,
+        damping: 20,
+        duration: 0.8,
       }}
     >
       {/* Image Section */}
