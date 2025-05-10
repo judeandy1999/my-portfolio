@@ -33,7 +33,7 @@ export default function WorkCard({ title, description, tags, imageUrl, link }: P
         type: "spring",
         stiffness: 80,
         damping: 20,
-        duration: 0.8,
+        duration: 0.4,
       }}
     >
       {/* Image Section */}
