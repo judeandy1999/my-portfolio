@@ -15,7 +15,7 @@ export default function SkillsGrid() {
             {/* Skill Icon with Hover Animation */}
             <div className="w-12 h-12 transform transition-transform duration-300 group-hover:scale-120">
               <Image
-                src={`/icons/${skill.toLowerCase().replace(/\s+/g, "-")}.svg`} // Dynamically load the SVG based on the skill name
+                src={`/icons/${skill.toLowerCase().replace(/\s+/g, "-")}.svg`}
                 alt={skill}
                 width={34}
                 height={34}
