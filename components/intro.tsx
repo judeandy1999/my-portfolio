@@ -27,12 +27,17 @@ export default function Intro() {
           exit={{ opacity: 0, y: 20 }}
           transition={{ duration: 1, delay: 1.8 }}
           className="flex gap-4 mt-10"
+        >
+          {/* Download CV Button */}
+          <a
+            href="/Jude_Andy_Convencido_-_Software_Developer__Software_Engineer.pdf" // Path to the CV file in the public directory
+            download="Jude_Andy_Convencido_CV.pdf" // Suggested file name for download
+            className="flex items-center bg-[#01861e] text-white px-7 py-3 hover:bg-[#175925] rounded-full hover:scale-105 transition-all duration-500 ease-in-out"
           >
-            <a className="flex items-center bg-[#01861e] text-white px-7 py-3 hover:bg-[#175925] rounded-full hover:scale-105 transition-all duration-500 ease-in-out">
-              Download CV <FontAwesomeIcon className="ml-2" icon={faArrowDown} size="xs" />
-            </a>
-          </motion.div>
-        </div>
+            Download CV <FontAwesomeIcon className="ml-2" icon={faArrowDown} size="xs" />
+          </a>
+        </motion.div>
+      </div>
     </section>
-  )
+  );
 }
