@@ -54,7 +54,7 @@ export const experiencesData = [
     `,
     date: "April 2022 - August 2022",
     skills: ["nextjs", "typescript", "react", "tailwind"],
-    imageUrl: "/pragtech-logo.png",
+    imageUrl: "/prag-logo-1.png",
   },
   {
     title: "Web Developer",
