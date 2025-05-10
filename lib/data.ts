@@ -40,7 +40,7 @@ export const experiencesData = [
       Optimized web application performance by more than 50% through strategic code refactoring and performance tuning.
     `,
     date: "August 2022 - Present",
-    skills: ["nextjs", "dotnet", "typescript", "react", "emberjs", "tailwind", "redux", "openai", "javascript"],
+    skills: ["nextjs", "dotnet", "typescript", "react", "emberjs", "tailwind", "redux", "openai", "javascript", "sql"],
     imageUrl: "/fullscale-logo.png",
   },
   {
@@ -53,7 +53,7 @@ export const experiencesData = [
       Built reusable components to streamline development and improve code maintainability.
     `,
     date: "April 2022 - August 2022",
-    skills: ["nextjs", "typescript", "react", "tailwind"],
+    skills: ["nextjs", "typescript", "react", "tailwind", "javascript"],
     imageUrl: "/prag-logo-1.png",
   },
   {
