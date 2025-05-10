@@ -56,14 +56,19 @@ export default function WorkCard({ title, description, tags, imageUrl, link }: P
         </h2>
         <p className="text-base md:text-lg text-gray-700">{description}</p>
         <div className="flex flex-wrap mt-4 gap-2">
-          {tags.map((tag, index) => (
-            <span
-              key={index}
-              className="text-sm md:text-base bg-gray-200 rounded-full px-3 py-1"
-            >
-              {tag}
-            </span>
-          ))}
+          <div className="flex flex-wrap gap-4 mt-4">
+            {tags.map((tag, index) => (
+              <div key={index} className="w-8 h-8">
+                <Image
+                  src={`/icons/${tag.toLowerCase().replace(/\s+/g, "-")}.svg`}
+                  alt={tag}
+                  width={20}
+                  height={20}
+                  className="object-contain"
+                />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </motion.div>

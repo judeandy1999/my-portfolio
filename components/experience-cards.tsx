@@ -31,7 +31,22 @@ export default function ExperienceCards() {
               <p className="text-lg font-medium text-gray-700">{experience.title}</p>
               <p className="text-sm text-gray-500">{experience.location}</p>
               <p className="text-sm text-gray-500 mb-4">{experience.date}</p>
-              <p className="text-gray-800 leading-relaxed">{experience.description}</p>
+              <p className="text-gray-800 leading-relaxed mb-4">{experience.description}</p>
+
+              {/* Skills Section */}
+              <div className="flex flex-wrap gap-4 mt-4">
+                {experience.skills.map((skill, skillIndex) => (
+                  <div key={skillIndex} className="w-8 h-8">
+                    <Image
+                      src={`/icons/${skill.toLowerCase().replace(/\s+/g, "-")}.svg`}
+                      alt={skill}
+                      width={20}
+                      height={20}
+                      className="object-contain"
+                    />
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         ))}
