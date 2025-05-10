@@ -2,7 +2,7 @@
 
 import React, { useRef } from "react";
 import Image from "next/image";
-import Link from "next/link"; // Import Link from Next.js
+import Link from "next/link";
 import { motion, useInView } from "framer-motion";
 
 type ProjectProps = {
@@ -15,24 +15,26 @@ type ProjectProps = {
 
 export default function WorkCard({ title, description, tags, imageUrl, link }: ProjectProps) {
   const ref = useRef<HTMLDivElement>(null); // Create a reference for the card
-  const isInView = useInView(ref, { once: true, margin: "-100px 0px" }); // Adjust margin to trigger animation closer to the viewport
+  const isInView = useInView(ref, { once: true, margin: "-250px 0px" }); // Trigger animation when in view
+
+  // Animation Variants
+  const cardVariants = {
+    hidden: { opacity: 0, y: 50, scale: 0.9 }, // Start below, slightly smaller, and invisible
+    visible: { opacity: 1, y: 0, scale: 1 }, // End in position, fully visible, and normal size
+  };
 
   return (
     <motion.div
       ref={ref} // Attach the reference to the card
       className="transition relative lg:min-h-[70vh] grid grid-cols-1 xl:grid-cols-[3fr_1.5fr] gap-0 lg:gap-6 justify-center items-center my-12"
-      initial={{ opacity: 0, y: 100, scale: 0.9, rotate: -5 }} // Initial state (hidden, below, scaled down, and slightly rotated)
-      animate={
-        isInView
-          ? { opacity: 1, y: 0, scale: 1, rotate: 0 } // Final state (visible, in position, scaled up, and no rotation)
-          : {}
-      }
+      variants={cardVariants} // Use animation variants
+      initial="hidden" // Initial animation state
+      animate={isInView ? "visible" : "hidden"} // Animate to visible when in view
       transition={{
-        duration: 0.8, // Slightly longer duration for smoothness
-        ease: [0.25, 0.8, 0.25, 1], // Custom cubic bezier easing for smooth transitions
-        type: "spring", // Spring-based animation for a natural feel
-        stiffness: 120, // Adjust stiffness for the spring effect
-        damping: 15, // Control the bounce effect
+        type: "spring", // Use spring-based animation
+        stiffness: 80, // Adjust stiffness for smoothness
+        damping: 20, // Control the bounce effect
+        duration: 0.8, // Optional: Set a duration for the animation
       }}
     >
       {/* Image Section */}
