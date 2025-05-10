@@ -1,6 +1,3 @@
-import { link } from "fs";
-import React from "react";
-
 export const links = [
   {
     name: "Work",
@@ -16,36 +13,57 @@ export const links = [
   },
 ] as const;
 
+export const educationData = [
+  { 
+    school: "Polytechnic University of the Philippines",
+    degree: "Bachelor of Science in Computer Science",
+    date: "2018 - 2022",
+    imageUrl: "/pup-logo.png",
+  },
+  { 
+    school: "STI College Novaliches",
+    degree: "Science, Technology, Engineering and Mathematics",
+    date: "2016 - 2018",
+    imageUrl: "/sti-logo.png",
+  },
+]
+
 export const experiencesData = [
   {
     title: "Software Developer",
-    company: "Full Scale Teams Ph, inc.",
+    company: "Full Scale Teams Ph, Inc.",
     location: "Cebu City, Philippines",
-    description:
-      `Developed web app and app features, ensure accessibility, cross-browser-compatibility and responsiveness using EmberJs, SCSS and Taiwind css 
-      Led the complete revamp of Business Website’s pricing page and navigation ensure responsiveness and cross-browser compatibility using HubSpot CMS
-      Entered Full Scale's Fast-Track program, I received comprehensive training in software development
-      Optimized web application performance by 20% through code refactoring and optimization`,
-    icon: React.createElement(''),
+    description: `
+      Played a key role in developing web application and new features, ensuring accessibility, responsiveness, and cross-browser compatibility using Ember.js, SCSS, and Tailwind CSS. 
+      Led the complete redesign of the business website's pricing page and navigation, improving user experience and responsiveness with HubSpot CMS. 
+      Successfully completed Full Scale's Fast-Track program, gaining advanced training in software development. 
+      Optimized web application performance by more than 50% through strategic code refactoring and performance tuning.
+    `,
     date: "August 2022 - Present",
+    imageUrl: "/fullscale-logo.png",
   },
   {
     title: "Front-End Web Developer",
-    company: "Pragtechnologies corp.",
+    company: "Pragtechnologies Corp.",
     location: "Marikina City, Philippines",
-    description:
-      `Develop and maintain modern front-end of websites using Next.js, GraphQl, SQL, and TailwindCss. I worked on creating web app and implementing it's feature. I also develop reusable components `,
-    icon: React.createElement(''),
-    date: "April 2022 - Augut 2022",
+    description: `
+      Designed and maintained modern front-end interfaces for web applications using Next.js, GraphQL, SQL, and Tailwind CSS. 
+      Collaborated with teams to develop and implement new features for web applications, ensuring seamless user experiences. 
+      Built reusable components to streamline development and improve code maintainability.
+    `,
+    date: "April 2022 - August 2022",
+    imageUrl: "/pragtech-logo.png",
   },
   {
-    title: "Web developer",
+    title: "Web Developer",
     company: "Freelance",
     location: "Quezon City, Philippines",
-    description:
-      `Develop Informative and Creative websites for Crypto Projects`,
-    icon: React.createElement(''),
+    description: `
+      Created visually appealing and informative websites for crypto projects, focusing on delivering engaging user experiences. 
+      Worked closely with clients to understand their needs and translate them into functional and creative web solutions.
+    `,
     date: "January 2021 - February 2022",
+    imageUrl: "/freelance-logo.png",
   },
 ] as const;
 
@@ -72,20 +90,27 @@ export const projectsData = [
       "SpotPH allows user to rate (star rating) and leave comments for local tourist spots in the Philippines. I used PHP and MySQL for the backend and JavaScript for the frontend.",
     tags: ["PHP", "JavaScript", "Css", "SQL"],
     imageUrl: '/project-1.gif',
-    link: "https://jconvencido.github.io/bln/",
+    link: "",
   },
   
 ];
 
 export const skillsData = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "TypeScript",
-  "React",
-  "Next.js",
-  "Git",
-  "Tailwind",
-  "Redux",
-  "Framer Motion",
+  "typescript",
+  "dotnet",
+  "react",
+  "nextjs",
+  "tailwind",
+  "mongodb",
+  "emberjs",
+  "redux",
+  "framer-motion",
+  "sql",
+  "git",
+  "hubspot",
+  "openai",
+  "html",
+  "css",
+  "javascript",
+  "php",
 ] as const;
