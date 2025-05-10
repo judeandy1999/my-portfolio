@@ -6,12 +6,11 @@ export default function Page() {
   return (
     <main className="h-screen flex items-center justify-center">
       <section className="text-center">
-        <h1 className="text-4xl font-bold text-gray-800 mb-6">Let's Connect</h1>
+        <h1 className="text-4xl font-bold text-gray-800 mb-6">Let&#39;s Connect</h1>
         <p className="text-lg text-gray-600 mb-12">
           Feel free to reach out to me through the platforms below or send me a message directly.
         </p>
 
-        {/* Social Links */}
         <div className="flex justify-center gap-8 mb-16">
           <a
             href="https://github.com/jconvencido"
