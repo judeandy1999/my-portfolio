@@ -10,7 +10,7 @@ export default function EducationCards() {
         {educationData.map((education, index) => (
           <div
             key={index}
-            className="flex border border-gray-200 rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow gap-4 items-center"
+            className="flex border dark:border-[#6da77a] border-gray-200 rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow gap-4 items-center"
           >
             <Image
               src={education.imageUrl}
@@ -21,8 +21,8 @@ export default function EducationCards() {
             />
             <div>
               <h3 className="text-2xl font-semibold text-[#01861e]">{education.school}</h3>
-              <p className="text-lg font-medium text-gray-700">{education.degree}</p>
-              <p className="text-sm text-gray-500">{education.date}</p>
+              <p className="text-lg font-medium dark:text-gray-200 text-gray-700">{education.degree}</p>
+              <p className="text-sm dark:text-gray-400 text-gray-500">{education.date}</p>
             </div>
           </div>
         ))}

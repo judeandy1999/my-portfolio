@@ -26,7 +26,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`antialiased`}
+        className={`antialiased dark:bg-gray-900 dark:text-gray-200`}
         style={{ fontFamily: karlaSans.style.fontFamily }}
       >
         <Header />

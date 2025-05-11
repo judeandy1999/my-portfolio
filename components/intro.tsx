@@ -17,7 +17,7 @@ export default function Intro() {
           transition={{ duration: 1, delay: 0.5 }}
           className="md:max-w-[35rem] lg:max-w-[50rem] flex justify-center flex-col align-start"
         >
-          <p className="text-[#01861e] text-xl font-bold md:text-[2xl] md:font-bold lg:text-[1.8rem] lg:font-extrabold">Hi, I am</p>
+          <p className="dark:text-[#6da77a] text-[#01861e] text-xl font-bold md:text-[2xl] md:font-bold lg:text-[1.8rem] lg:font-extrabold">Hi, I am</p>
           <h1 className="text-[1.5rem] font-extrabold md:text-[2.5rem] lg:text-[3rem]">Jude Andy Convencido</h1>
           <h4 className="text-lg font-bold md:text-xl lg:text-2xl">Software Developer </h4>
           <p className="mt-4 text-sm md:text-l lg:text-xl">
@@ -46,7 +46,7 @@ export default function Intro() {
           <a
             href="/Jude_Andy_Convencido_-_Software_Developer__Software_Engineer.pdf"
             download="Jude_Andy_Convencido_CV.pdf"
-            className="flex items-center bg-[#01861e] text-white px-7 py-3 hover:bg-[#175925] rounded-full hover:scale-105 transition-all duration-500 ease-in-out"
+            className="flex items-center dark:bg-[#000] bg-[#01861e] text-white px-7 py-3 hover:bg-[#175925] rounded-full hover:scale-105 transition-all duration-500 ease-in-out"
           >
             Download CV <FontAwesomeIcon className="ml-2" icon={faArrowDown} size="xs" />
           </a>

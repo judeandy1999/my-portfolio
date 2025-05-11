@@ -6,8 +6,8 @@ export default function Page() {
   return (
     <main className="h-screen flex items-center justify-center">
       <section className="text-center">
-        <h1 className="text-4xl font-bold text-gray-800 mb-6">Let&#39;s Connect</h1>
-        <p className="text-lg text-gray-600 mb-12">
+        <h1 className="text-4xl font-bold dark:text-gray-200 text-gray-800 mb-6">Let&#39;s Connect</h1>
+        <p className="text-lg dark:text-gray-400 text-gray-600 mb-12">
           Feel free to reach out to me through the platforms below or send me a message directly.
         </p>
 
