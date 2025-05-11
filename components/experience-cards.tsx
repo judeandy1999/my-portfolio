@@ -10,7 +10,7 @@ export default function ExperienceCards() {
         {experiencesData.map((experience, index) => (
           <div
             key={index}
-            className="border border-gray-200 flex-col rounded-lg p-8 shadow-md hover:shadow-lg transition-shadow flex lg:items-start gap-6 bg-white"
+            className="border border-gray-200 flex-col rounded-lg p-8 shadow-md hover:shadow-lg transition-shadow flex items-start gap-6 bg-white"
           >
             {/* Logo Section */}
             {experience.imageUrl && (
