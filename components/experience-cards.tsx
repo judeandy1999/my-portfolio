@@ -10,7 +10,7 @@ export default function ExperienceCards() {
         {experiencesData.map((experience, index) => (
           <div
             key={index}
-            className="border border-gray-200 flex-col rounded-lg p-8 shadow-md hover:shadow-lg transition-shadow flex items-start gap-6 bg-white"
+            className="dark:bg-gray-900 dark:text-gray-200 border dark:border-[#6da77a] border-gray-200 flex-col rounded-lg p-8 shadow-md hover:shadow-lg transition-shadow flex items-start gap-6 bg-white"
           >
             {/* Logo Section */}
             {experience.imageUrl && (
@@ -27,11 +27,11 @@ export default function ExperienceCards() {
 
             {/* Content Section */}
             <div className="flex-1">
-              <h3 className="text-2xl font-semibold text-[#01861e]">{experience.company}</h3>
-              <p className="text-lg font-medium text-gray-700">{experience.title}</p>
-              <p className="text-sm text-gray-500">{experience.location}</p>
-              <p className="text-sm text-gray-500 mb-4">{experience.date}</p>
-              <p className="text-gray-800 leading-relaxed mb-4">{experience.description}</p>
+              <h3 className="text-2xl font-semibold dark:text-[#6da77a] text-[#01861e]">{experience.company}</h3>
+              <p className="dark:text-gray-200 text-lg font-medium text-gray-700">{experience.title}</p>
+              <p className="dark:text-gray-400 text-sm text-gray-500">{experience.location}</p>
+              <p className="dark:text-gray-400 text-sm text-gray-500 mb-4">{experience.date}</p>
+              <p className="dark:text-gray-400 text-gray-800 leading-relaxed mb-4">{experience.description}</p>
 
               {/* Skills Section */}
               <div className="flex flex-wrap gap-4 mt-4">

@@ -50,10 +50,10 @@ export default function WorkCard({ title, description, tags, imageUrl, link }: P
       </Link>
       {/* Content Section */}
       <div className="px-6 md:px-8 lg:px-4">
-        <h2 className="text-[#01861e] mb-4 text-2xl md:text-3xl lg:text-[3rem] leading-[1.2] lg:max-w-3/4">
+        <h2 className="dark:text-[#6da77a] text-[#01861e] mb-4 text-2xl md:text-3xl lg:text-[3rem] leading-[1.2] lg:max-w-3/4">
           {title}
         </h2>
-        <p className="text-base md:text-lg text-gray-700">{description}</p>
+        <p className="text-base md:text-lg text-gray-700 dark:text-gray-200">{description}</p>
         <div className="flex flex-wrap mt-4 gap-2">
           <div className="flex flex-wrap gap-4 mt-4">
             {tags.map((tag, index) => (
