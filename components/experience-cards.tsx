@@ -14,7 +14,7 @@ export default function ExperienceCards() {
           >
             {/* Logo Section */}
             {experience.imageUrl && (
-              <div className="flex-shrink-0 h-20 w-40 mb-4">
+              <div className="flex-shrink-0 h-30 w-40 mb-4 bg-gray-none dark:bg-[#383e52] rounded-lg p-2">
                 <Image
                   src={experience.imageUrl}
                   alt={`${experience.company} logo`}
