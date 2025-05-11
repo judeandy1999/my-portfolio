@@ -13,7 +13,7 @@ export default function SkillsGrid() {
             className="relative group flex flex-col items-center justify-center text-center gap-2"
           >
             {/* Skill Icon with Hover Animation */}
-            <div className="w-14 h-14 flex items-center justify-center rounded-full bg-transparent dark:bg-[#334437] transform transition-transform duration-300 group-hover:scale-110">
+            <div className="w-14 h-14 flex items-center justify-center rounded-full bg-transparent dark:bg-[#383e52] transform transition-transform duration-300 group-hover:scale-110">
               <Image
                 src={`/icons/${skill.toLowerCase().replace(/\s+/g, "-")}.svg`}
                 alt={skill}
