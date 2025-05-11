@@ -10,11 +10,11 @@ export default function ExperienceCards() {
         {experiencesData.map((experience, index) => (
           <div
             key={index}
-            className="border border-gray-200 flex-col lg:flex-row rounded-lg p-8 shadow-md hover:shadow-lg transition-shadow flex items-center gap-6 bg-white"
+            className="border border-gray-200 flex-col rounded-lg p-8 shadow-md hover:shadow-lg transition-shadow flex lg:items-start gap-6 bg-white"
           >
             {/* Logo Section */}
             {experience.imageUrl && (
-              <div className="flex-shrink-0 h-20 w-40 lg:h-40">
+              <div className="flex-shrink-0 h-20 w-40 mb-4">
                 <Image
                   src={experience.imageUrl}
                   alt={`${experience.company} logo`}
