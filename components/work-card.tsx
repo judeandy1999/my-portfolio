@@ -45,6 +45,7 @@ export default function WorkCard({ title, description, tags, imageUrl, link }: P
             layout="fill"
             objectFit="contain"
             className="rounded-lg"
+            loading="lazy"
           />
         </div>
       </Link>
