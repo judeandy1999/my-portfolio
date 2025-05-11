@@ -18,6 +18,7 @@ export default function EducationCards() {
               width={84}
               height={84}
               className="object-contain"
+              loading="lazy"
             />
             <div>
               <h3 className="text-2xl font-semibold text-[#01861e]">{education.school}</h3>
