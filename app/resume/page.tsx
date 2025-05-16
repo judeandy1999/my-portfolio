@@ -1,3 +1,4 @@
+'use client';
 import ExperienceCards from "@/components/experience-cards";
 import SkillsGrid from "@/components/skills-grid";
 import EducationCards from "@/components/education-cards";
