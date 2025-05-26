@@ -27,7 +27,7 @@ export default function DarkModeToggle() {
 
   return (
     <>
-      {/* Toggle Switch for Desktop */}
+      {/* Toggle Switch for Desktop View */}
       <label className="relative items-center cursor-pointer hidden lg:inline-flex">
         <input
           type="checkbox"
