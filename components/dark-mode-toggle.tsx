@@ -45,7 +45,7 @@ export default function DarkModeToggle() {
         </span>
       </label>
 
-      {/* Clickable Icon for Mobile and Tablet */}
+      {/* Clickable Icon for Mobile and Tablet View */}
       <label className="mr-2 relative items-center cursor-pointer inline-flex lg:hidden">
         <input
           type="checkbox"
