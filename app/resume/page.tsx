@@ -9,6 +9,6 @@ export default function Page() {
       <SkillsGrid />
       <ExperienceCards />
         <EducationCards />
-    </main>
+  </main>
   );
 }
