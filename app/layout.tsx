@@ -57,7 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className={`antialiased dark:bg-gray-900 dark:text-gray-200`} style={{ fontFamily: karlaSans.style.fontFamily }}>
         <Header />
-            {children}
+          {children}
       </body>
     </html>
   );
