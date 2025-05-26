@@ -7,8 +7,8 @@ export default function Page() {
   return (
     <main className="py-28 px-6 sm:px-10 lg:px-[12rem]">
       <SkillsGrid />
-      <ExperienceCards />
-      <EducationCards />
+    <ExperienceCards />
+    <EducationCards />
     </main>
   );
 }
