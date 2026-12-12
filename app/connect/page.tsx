@@ -29,7 +29,7 @@ export default function Page() {
             <FontAwesomeIcon icon={faLinkedin} size="2x" className="text-blue-600" />
           </a>
           <a
-            href="mailto:judeandy@jconvencido.com"
+            href="mailto:cjudeandy@gmail.com"
             className="flex items-center justify-center w-16 h-16 bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition-all duration-300"
           >
             <FontAwesomeIcon icon={faEnvelope} size="2x" className="text-red-500" />
