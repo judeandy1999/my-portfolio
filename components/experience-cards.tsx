@@ -2,6 +2,7 @@ import React from "react";
 import { experiencesData } from "@/lib/data";
 import Image from "next/image";
 import SectionContainer from "./section-container";
+import SkillIcon from "./skill-icon";
 
 export default function ExperienceCards() {
   return (
@@ -26,20 +27,20 @@ export default function ExperienceCards() {
             <div className="flex-1">
               <h3 className="text-2xl font-semibold dark:text-[#6da77a] text-[#01861e]">{experience.company}</h3>
               <p className="dark:text-gray-200 text-lg font-medium text-gray-700">{experience.title}</p>
-              <p className="dark:text-gray-400 text-sm text-gray-500">{experience.location}</p>
+              {experience.location ? (
+                <p className="dark:text-gray-400 text-sm text-gray-500">{experience.location}</p>
+              ) : null}
               <p className="dark:text-gray-400 text-sm text-gray-500 mb-4">{experience.date}</p>
-              <p className="dark:text-gray-400 text-gray-800 leading-relaxed mb-4">{experience.description}</p>
+              <div className="space-y-4 dark:text-gray-400 text-gray-800 leading-relaxed mb-4">
+                {experience.highlights.map((highlight) => (
+                  <p key={highlight}>{highlight}</p>
+                ))}
+              </div>
 
               <div className="flex flex-wrap gap-4 mt-4">
-                {experience.skills.map((skill, skillIndex) => (
-                  <div key={skillIndex} className="w-8 h-8">
-                    <Image
-                      src={`/icons/${skill.toLowerCase().replace(/\s+/g, "-")}.svg`}
-                      alt={skill}
-                      width={20}
-                      height={20}
-                      className="object-contain"
-                    />
+                {experience.skills.map((skill) => (
+                  <div key={skill} className="flex h-8 w-8 items-center justify-center">
+                    <SkillIcon skill={skill} size={20} />
                   </div>
                 ))}
               </div>
