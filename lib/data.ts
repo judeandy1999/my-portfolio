@@ -50,7 +50,7 @@ export const experiencesData = [
     ],
     date: "April 2026 - Present",
     skills: ["html", "css", "javascript", "wordpress", "vercel"],
-    imageUrl: "",
+    imageUrl: "/abrahams-logo.png",
   },
   {
     title: "Lead Software Developer",
@@ -62,7 +62,7 @@ export const experiencesData = [
     ],
     date: "April 2025 - January 2026",
     skills: ["nextjs", "typescript", "tailwind", "sql", "supabase", "vercel"],
-    imageUrl: "",
+    imageUrl: "/vamossy-logo.png",
   },
   {
     title: "Lead Web Developer",
@@ -74,7 +74,7 @@ export const experiencesData = [
     ],
     date: "September 2024 - February 2025",
     skills: ["nextjs", "tailwind", "javascript", "wordpress", "vercel", "webflow", "supabase"],
-    imageUrl: "",
+    imageUrl: "/tether-logo.png",
   },
   {
     title: "Freelance Web Developer",

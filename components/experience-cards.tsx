@@ -14,13 +14,13 @@ export default function ExperienceCards() {
             className="dark:bg-gray-900 dark:text-gray-200 border dark:border-[#6da77a] border-gray-200 flex-col rounded-lg p-8 shadow-md hover:shadow-lg transition-shadow flex items-start gap-6 bg-white"
           >
             {experience.imageUrl && (
-              <div className="flex-shrink-0 h-30 w-40 mb-4 bg-gray-none dark:bg-[#383e52] rounded-lg p-2">
+              <div className="mb-4 flex h-20 w-48 flex-shrink-0 items-center justify-center rounded-lg bg-white p-2">
                 <Image
                   src={experience.imageUrl}
                   alt={`${experience.company} logo`}
                   width={180}
-                  height={180}
-                  className="rounded-lg object-contain"
+                  height={72}
+                  className="max-h-16 w-auto object-contain"
                 />
               </div>
             )}
@@ -28,9 +28,10 @@ export default function ExperienceCards() {
               <h3 className="text-2xl font-semibold dark:text-[#6da77a] text-[#01861e]">{experience.company}</h3>
               <p className="dark:text-gray-200 text-lg font-medium text-gray-700">{experience.title}</p>
               {experience.location ? (
-                <p className="dark:text-gray-400 text-sm text-gray-500">{experience.location}</p>
-              ) : null}
-              <p className="dark:text-gray-400 text-sm text-gray-500 mb-4">{experience.date}</p>
+                <p className="mb-4 text-sm text-gray-500 dark:text-gray-400">{experience.location}</p>
+              ) : (
+                <div className="mb-4" />
+              )}
               <div className="space-y-4 dark:text-gray-400 text-gray-800 leading-relaxed mb-4">
                 {experience.highlights.map((highlight) => (
                   <p key={highlight}>{highlight}</p>
